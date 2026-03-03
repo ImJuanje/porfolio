@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Jesús Cuartero | Portfolio</title>
+  <meta name="description" content="Portfolio de Juan Jesús Cuartero, desarrollador de software con experiencia en PL/SQL, Oracle APEX, modernización de aplicaciones y desarrollo web con HTML, CSS y JavaScript." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function () {
+      emailjs.init({ publicKey: "YOUR_PUBLIC_KEY" });
+    })();
+  </script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="nav__logo">Juan Jesús <span>Cuartero</span></div>
+      <button class="nav__toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#skills">Tecnologías</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero" id="inicio">
+      <div class="hero__content reveal">
+        <p class="hero__eyebrow">Desarrollador de Software</p>
+        <h1 class="hero__title">Juan Jesús Cuartero Valencia</h1>
+        <p class="hero__subtitle">
+          Desarrollador con experiencia en logística, modernización de aplicaciones y desarrollo web.
+          He trabajado con PL/SQL y Oracle APEX en entornos empresariales, y en paralelo he creado proyectos
+          propios de webs y landings con HTML, CSS y JavaScript.
+        </p>
+        <div class="hero__actions">
+          <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+          <a href="#experiencia" class="btn btn--ghost">Ver experiencia profesional</a>
+        </div>
+        <div class="hero__tags">
+          <span>PL/SQL · Oracle APEX</span>
+          <span>HTML · CSS · JavaScript</span>
+          <span>Aplicaciones logísticas</span>
+          <span>Modernización de legacy</span>
+        </div>
+      </div>
+      <div class="hero__photo reveal">
+        <div class="photo-frame">
+          <!-- Pon aquí tu foto real -->
+          <img src="juanje.png" alt="Foto de Juan Jesús Cuartero" />
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- PROYECTOS PROPIOS -->
+    <section class="section" id="proyectos">
+      <div class="section__header">
+        <h2 class="section__title">Proyectos propios</h2>
+        <p class="section__subtitle">
+          Desarrollo de webs, landings y productos propios que he creado fuera del entorno corporativo, para practicar, aprender y construir soluciones reales.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Inmobiliaria 10K -->
+        <article class="project-card reveal">
+          <div class="project-card__tag">Proyecto personal</div>
+          <h3 class="project-card__title">Plataforma inmobiliaria “Castilla Prime”</h3>
+          <p class="project-card__text">
+            Proyecto de portfolio orientado a una agencia inmobiliaria de alto valor. Incluye landing principal,
+            listado de propiedades, detalle, blog y contacto, simulando una web valorada como proyecto 10K.
+          </p>
+          <ul class="project-card__list">
+            <li>Estructura multi-página con filtros de búsqueda y páginas de detalle.</li>
+            <li>Blog inmobiliario preparado para contenido SEO.</li>
+            <li>Maquetación responsive con HTML, CSS y JavaScript.</li>
+          </ul>
+          <div class="project-card__footer">
+            <span class="project-card__stack">HTML · CSS · JS</span>
+          <!--  <a href="URL_CASTILLA_PRIME" target="_blank" rel="noreferrer" class="project-card__link">Ver online</a>-->
+          </div>
+        </article>
+
+        <!-- Página de venta de ebooks -->
+        <article class="project-card reveal">
+          <div class="project-card__tag">Proyecto propio</div>
+          <h3 class="project-card__title">Landing de ebooks con Stripe</h3>
+          <p class="project-card__text">
+            Página con 6 ebooks conectados a Stripe Payment Links, pensada para validar la venta de infoproductos
+            de forma sencilla y sin backend.
+          </p>
+          <ul class="project-card__list">
+            <li>Grid de productos con títulos, descripciones y precios.</li>
+            <li>Integración con Stripe mediante Payment Links y página de gracias.</li>
+            <li>Diseño responsivo y ligero en HTML, CSS y JavaScript.</li>
+          </ul>
+          <div class="project-card__footer">
+            <span class="project-card__stack">HTML · CSS · JS · Stripe</span>
+           <!-- <a href="URL_EBOOKS" target="_blank" rel="noreferrer" class="project-card__link">Ver online</a>-->
+          </div>
+        </article>
+
+        <!-- Webs para negocios / catálogos -->
+        <article class="project-card reveal">
+          <div class="project-card__tag">Proyecto propio</div>
+          <h3 class="project-card__title">Webs para negocios locales y catálogos</h3>
+          <p class="project-card__text">
+            Conjunto de demos para negocios como barberías o tiendas de PVC, centradas en presentar servicios,
+            catálogo y contacto de forma clara y moderna.
+          </p>
+          <ul class="project-card__list">
+            <li>Landing para barbería con diseño urbano y enfoque en branding.</li>
+            <li>Web de catálogo con filtros en JavaScript y página de detalle de producto.</li>
+            <li>Formularios de contacto y estructura orientada a negocio local.</li>
+          </ul>
+          <div class="project-card__footer">
+            <span class="project-card__stack">HTML · CSS · JS</span>
+           <!-- <a href="URL_BUSINESS_DEMOS" target="_blank" rel="noreferrer" class="project-card__link">Ver ejemplos</a>-->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA PROFESIONAL -->
+    <section class="section section--alt" id="experiencia">
+      <div class="section__header">
+        <h2 class="section__title">Experiencia profesional</h2>
+        <p class="section__subtitle">
+          Trayectoria en entornos logísticos, modernización de sistemas y desarrollo full stack, principalmente con PL/SQL, Oracle APEX y tecnologías relacionadas.
+        </p>
+      </div>
+
+      <div class="section__inner about">
+        <div class="about__text reveal">
+          <h3>Hiberus – Desarrollador Analista PL/SQL (06/25 – 03/26)</h3>
+          <p>
+            Desarrollo y mantenimiento de procedimientos, triggers y paquetes PL/SQL en bases de datos Oracle,
+            centrados en procesos logísticos y optimización de rendimiento.
+          </p>
+          <p>
+            Generación de reportes y procesos automáticos usando Oracle APEX y Crystal Reports, así como integración
+            con otros sistemas mediante herramientas colaborativas y Visual Studio Code.
+          </p>
+
+          <h3>Panter Industrial Zapatera – Desarrollador FullStack (05/24 – 05/25)</h3>
+          <p>
+            Modernización de aplicaciones de gestión interna usando Clipper, FiveWin, Harbour y MySQL, con foco en
+            stock, entradas y salidas de material y optimización de procesos logísticos.
+          </p>
+          <p>
+            Rediseño de interfaces en entornos de producción, aportando mejoras en usabilidad y flujo de trabajo.
+          </p>
+
+          <h3>Körber Supply Chain – Junior IT Consultant / PL/SQL (08/23 – 05/24)</h3>
+          <p>
+            Gestión y resolución de tickets, comunicación con clientes y desarrollo de funcionalidades en sistemas logísticos.
+          </p>
+          <p>
+            Soporte y mantenimiento de bases de datos en PL/SQL, así como optimización de sistemas de logística automatizados.
+          </p>
+
+          <h3>DXC Technology – Desarrollador Low Code & Full Stack (04/23 – 06/23)</h3>
+          <p>
+            Desarrollo frontend y backend con C#, HTML, CSS y SQL en un entorno de OutSystems, participando en el
+            proyecto “Garantía” para el Grupo Sabadell.
+          </p>
+
+          <h3>ERP y Oracle APEX – Desarrollador PL/SQL & APEX (11/22 – 02/23)</h3>
+          <p>
+            Desarrollo y mantenimiento de aplicaciones en Oracle APEX y PL/SQL, implementación de ERP en sectores
+            como logística, hostelería y calzado, y optimización de bases de datos.
+          </p>
+        </div>
+
+        <div class="about__highlight reveal">
+          <div class="about__stat">
+            <span class="about__stat-number">DAM</span>
+            <span class="about__stat-label">Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (2021–2023).</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">PL/SQL</span>
+            <span class="about__stat-label">Experiencia en entornos Oracle, APEX y sistemas logísticos.</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number">Web</span>
+            <span class="about__stat-label">Desarrollo de proyectos personales en HTML, CSS y JavaScript.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section class="section" id="skills">
+      <div class="section__header">
+        <h2 class="section__title">Tecnologías y competencias</h2>
+        <p class="section__subtitle">
+          Mezcla de backend en PL/SQL y ecosistema Oracle, con base sólida en desarrollo web.
+        </p>
+      </div>
+      <div class="skills-grid">
+        <div class="skills-group reveal">
+          <h3>Desarrollo web</h3>
+          <ul>
+            <li>HTML5, CSS3, JavaScript y Bootstrap 5.</li>
+            <li>Maquetación responsive y uso de Flexbox / Grid.</li>
+            <li>GliderJS y componentes interactivos en JavaScript.</li>
+            <li>Diseño de landings, portfolios y catálogos de producto.</li>
+          </ul>
+        </div>
+        <div class="skills-group reveal">
+          <h3>Backend y bases de datos</h3>
+          <ul>
+            <li>PL/SQL, triggers, paquetes y procedimientos almacenados.</li>
+            <li>Oracle APEX para aplicaciones internas y reporting.</li>
+            <li>MySQL, PostgreSQL, HeidiSQL y herramientas asociadas.</li>
+            <li>Experiencia con SQL, C#, Java, Python y C/C++.</li>
+          </ul>
+        </div>
+        <div class="skills-group reveal">
+          <h3>Soft skills y otros</h3>
+          <ul>
+            <li>Comunicación con clientes y trabajo en equipo.</li>
+            <li>Pensamiento analítico y orientación a resultados.</li>
+            <li>Adaptabilidad a nuevas tecnologías y entornos ágiles.</li>
+            <li>Español y catalán nativos, inglés conversacional.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>© <span id="year"></span> Juan Jesús Cuartero. Portfolio personal.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
